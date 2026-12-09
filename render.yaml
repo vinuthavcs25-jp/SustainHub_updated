@@ -14,7 +14,4 @@ services:
         value: /var/data/sustainhub.db
       - key: SUSTAINHUB_UPLOAD_DIR
         value: /var/data/uploads
-    disk:
-      name: sustainhub-data
-      mountPath: /var/data
-      sizeGB: 1
+    
